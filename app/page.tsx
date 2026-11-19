@@ -5,9 +5,9 @@ const FORMS = 'https://forms.gle/KBYF6QJyaCpgzQuUA';
 
 // Próximos eventos: edite aqui (data, nome).
 const INSTA = 'https://www.instagram.com/lesbilab/';
-const EVENTOS = [
+const EVENTOS: { data: string; nome: string; info: string; dm: boolean; ingresso?: string }[] = [
   { data: '27/11', nome: 'Cinema LESBILAB · sessão sáfica', info: 'Sexta, a partir das 21h · Cidade 9 (Av. Venâncio Aires, 240, Cidade Baixa, Porto Alegre) · DJ set + filme + DJ set com Sofia, Luna Lorenzon e Ju Klein · Filme em breve · Ingresso R$ 15 · 18+ · Para comprar, chama a gente na DM do @lesbilab.', dm: true },
-  { data: '11/12', nome: 'Roda de Samba', info: 'Informações em breve.', dm: false },
+  { data: '11/12', nome: 'Samba LESBILAB', info: 'As Rainhas na roda e as DJs Ju Klein e Fô Machado na pista · Sexta, às 23h · Cidade 9 (Av. Venâncio Aires, 240, Cidade Baixa, Porto Alegre) · 18+', dm: false, ingresso: 'https://shotgun.live/pt-pt/events/samba-lesbilab' },
 ];
 
 const EIXOS = [
@@ -35,6 +35,7 @@ export default function OColetivo() {
                   <span className="font-display uppercase text-xl md:text-2xl leading-[1.25]">{e.nome}</span>
                   <span className="text-sm md:text-base opacity-90">
                     {e.info}{e.dm && <> <a href={INSTA} target="_blank" rel="noopener noreferrer" className="underline text-verde">Abrir o Instagram</a></>}
+                    {e.ingresso && <> <a href={e.ingresso} target="_blank" rel="noopener noreferrer" className="inline-block mt-1 bg-amarelo text-roxo font-semibold px-2.5 py-0.5 no-underline">Comprar ingresso</a></>}
                   </span>
                 </span>
               </li>
