@@ -7,7 +7,7 @@ const FORMS = 'https://forms.gle/KBYF6QJyaCpgzQuUA';
 const INSTA = 'https://www.instagram.com/lesbilab/';
 const EVENTOS: { data: string; nome: string; info: string; dm: boolean; ingresso?: string }[] = [
   { data: '27/11', nome: 'Cinema LESBILAB · sessão sáfica', info: 'Sexta, a partir das 21h · Cidade 9 (Av. Venâncio Aires, 240, Cidade Baixa, Porto Alegre) · DJ set + filme + DJ set com Sofia, Luna Lorenzon e Ju Klein · Filme em breve · Ingresso R$ 15 · 18+ · Para comprar, chama a gente na DM do @lesbilab.', dm: true },
-  { data: '11/12', nome: 'Samba LESBILAB', info: 'As Rainhas na roda e as DJs Ju Klein e Fô Machado na pista · Sexta, às 23h · Cidade 9 (Av. Venâncio Aires, 240, Cidade Baixa, Porto Alegre) · 18+', dm: false, ingresso: 'https://shotgun.live/pt-pt/events/samba-lesbilab' },
+  { data: '11/12', nome: 'Último rolê LESBILAB do ano', info: 'DJs Ju Klein e Fô Machado na pista · Sexta, às 23h · Cidade 9 (Av. Venâncio Aires, 240, Cidade Baixa, Porto Alegre) · 18+', dm: false, ingresso: 'https://shotgun.live/pt-pt/events/samba-lesbilab' },
 ];
 
 const EIXOS = [
