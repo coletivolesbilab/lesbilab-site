@@ -9,7 +9,7 @@ export function Importador({ categorias }: { categorias: string[] }) {
   const [mapa, setMapa] = useState<Record<string, string>>({});
   const [msg, setMsg] = useState(''); const [ocupado, setOcupado] = useState(false);
   const [filtro, setFiltro] = useState<'todas' | 'revisar' | 'dup'>('todas');
-  const [publicar, setPublicar] = useState(false);
+  const [publicar, setPublicar] = useState(true);
 
   async function ler(f: File) {
     setOcupado(true); setMsg('');
